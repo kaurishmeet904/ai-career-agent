@@ -51,7 +51,7 @@ st.sidebar.title("🚀 AI Career Agent")
 st.sidebar.caption("Your All-in-One Career Companion")
 
 # Check Streamlit Secrets first (for cloud deployment), else ask in sidebar
-default_key = ""
+default_key = st.secrets.get("GEMINI_API_KEY", "")
 api_key = st.sidebar.text_input("🔑 Enter Gemini API Key", value=default_key, type="password")
 
 menu = st.sidebar.radio(
