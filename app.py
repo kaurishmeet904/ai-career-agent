@@ -70,7 +70,7 @@ import time
 def ask_gemini(prompt):
     if not api_key:
         return "⚠️ Please enter your Gemini API Key in the left sidebar first!"
-    client = genai.Client(api_key=api_key)
+   client = genai.Client(vertexai=True, api_key=api_key)
     for model_name in ["gemini-2.5-flash", "gemini-2.0-flash"]:
         for attempt in range(2):
             try:
