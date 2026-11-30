@@ -84,8 +84,8 @@ def ask_gemini(prompt):
                 if "503" in last_error or "UNAVAILABLE" in last_error:
                     time.sleep(2)
                     continue
-                break 
-       return f"Error: {last_error}"
+                break
+    return f"Error: {last_error}"
 # --- 1. PROGRESS & ANALYTICS DASHBOARD ---
 if menu == "📊 Progress & Analytics":
     st.title("📊 Career Progress & Analytics Dashboard")
