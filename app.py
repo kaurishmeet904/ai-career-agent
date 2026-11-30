@@ -85,12 +85,7 @@ def ask_gemini(prompt):
                     time.sleep(2)
                     continue
                 break
-    return (
-        "Hi! Main tumhara **AI Personal Career Agent** hoon 🚀 (Abhi Gemini cloud server par high traffic hai, isliye main Smart Backup Mode se jawab de raha hoon):\n\n"
-        "1. **Skill Focus:** Python, SQL, Linux aur Cloud (AWS) ke core projects GitHub par deploy karo.\n"
-        "2. **Resume Tip:** Har project mein measurable impact likho (jaise *'Built an AI Career Agent using Python, Streamlit & Gemini API'*).\n"
-        "3. **Next Step:** Mock Interview aur Application Tracker tabs use karke apni preparation track karo!"
-    )
+return f"Error: {last_error}"
 # --- 1. PROGRESS & ANALYTICS DASHBOARD ---
 if menu == "📊 Progress & Analytics":
     st.title("📊 Career Progress & Analytics Dashboard")
